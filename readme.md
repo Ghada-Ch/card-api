@@ -37,23 +37,26 @@
 
 <table>
   <tr>
-    <td align="center" width="25%">
-      <img src="https://card-api-three.vercel.app/api/card?theme=anime&name=Ghada&initials=GC&role=Full+Stack+Dev" width="200" />
+    <td align="center">
+      <img src="https://card-api-three.vercel.app/api/card?theme=anime&name=Ghada&initials=GC&role=Full+Stack+Dev" width="350" />
       <br/>
       <b>🌸 Anime</b>
     </td>
-    <td align="center" width="25%">
-      <img src="https://card-api-three.vercel.app/api/card?theme=cyber&name=Ghada&initials=GC&role=Full+Stack+Dev" width="200" />
+    <td align="center">
+      <img src="https://card-api-three.vercel.app/api/card?theme=cyber&name=Ghada&initials=GC&role=Full+Stack+Dev" width="350" />
       <br/>
       <b>⚡ Cyber</b>
     </td>
-    <td align="center" width="25%">
-      <img src="https://card-api-three.vercel.app/api/card?theme=neon&name=Ghada&initials=GC&role=Full+Stack+Dev" width="200" />
+  </tr>
+
+  <tr>
+    <td align="center">
+      <img src="https://card-api-three.vercel.app/api/card?theme=neon&name=Ghada&initials=GC&role=Full+Stack+Dev" width="350" />
       <br/>
       <b>💜 Neon</b>
     </td>
-    <td align="center" width="25%">
-      <img src="https://card-api-three.vercel.app/api/card?theme=kawaii&name=Ghada&initials=GC&role=Full+Stack+Dev" width="200" />
+    <td align="center">
+      <img src="https://card-api-three.vercel.app/api/card?theme=kawaii&name=Ghada&initials=GC&role=Full+Stack+Dev" width="350" />
       <br/>
       <b>🍭 Kawaii</b>
     </td>
