@@ -38,12 +38,12 @@
 <table>
   <tr>
     <td align="center">
-      <img src="https://card-api-three.vercel.app/api/card?theme=anime&name=Ghada&initials=GC&role=Full+Stack+Dev" width="350" />
+      <img src="https://card-api-three.vercel.app/api/card?theme=anime&name=Your+Name&initials=YN&role=Full-Stack+Developer&tags=React%2CTypeScript%2CNode.js%2COpen+Source&github=https%3A%2F%2Fgithub.com%2Fyourname&twitter=https%3A%2F%2Ftwitter.com%2Fyourname&linkedin=username&discord=username" width="350" />
       <br/>
       <b>🌸 Anime</b>
     </td>
     <td align="center">
-      <img src="https://card-api-three.vercel.app/api/card?theme=cyber&name=Ghada&initials=GC&role=Full+Stack+Dev" width="350" />
+      <img src="https://card-api-three.vercel.app/api/card?theme=cyber&name=Your+Name&initials=YN&role=Full-Stack+Developer&tags=React%2CTypeScript%2CNode.js%2COpen+Source&github=https%3A%2F%2Fgithub.com%2Fyourname&twitter=https%3A%2F%2Ftwitter.com%2Fyourname&linkedin=username&discord=username" width="350" />
       <br/>
       <b>⚡ Cyber</b>
     </td>
@@ -51,12 +51,12 @@
 
   <tr>
     <td align="center">
-      <img src="https://card-api-three.vercel.app/api/card?theme=neon&name=Ghada&initials=GC&role=Full+Stack+Dev" width="350" />
+      <img src="https://card-api-three.vercel.app/api/card?theme=neon&name=Your+Name&initials=YN&role=Full-Stack+Developer&tags=React%2CTypeScript%2CNode.js%2COpen+Source&github=https%3A%2F%2Fgithub.com%2Fyourname&twitter=https%3A%2F%2Ftwitter.com%2Fyourname&linkedin=username&discord=username" width="350" />
       <br/>
       <b>💜 Neon</b>
     </td>
     <td align="center">
-      <img src="https://card-api-three.vercel.app/api/card?theme=kawaii&name=Ghada&initials=GC&role=Full+Stack+Dev" width="350" />
+      <img src="https://card-api-three.vercel.app/api/card?theme=kawaii&name=Your+Name&initials=YN&role=Full-Stack+Developer&tags=React%2CTypeScript%2CNode.js%2COpen+Source&github=https%3A%2F%2Fgithub.com%2Fyourname&twitter=https%3A%2F%2Ftwitter.com%2Fyourname&linkedin=username&discord=username" width="350" />
       <br/>
       <b>🍭 Kawaii</b>
     </td>
@@ -208,12 +208,6 @@ vercel --prod
 ---
 
 ## 🛣 Roadmap
-
-```
- ████████████████████░░░░  80%  Core themes
- ████████████████░░░░░░░░  65%  API stability
- ████████░░░░░░░░░░░░░░░░  35%  Advanced effects
-```
 
 - [x] Anime, Cyber, Neon, Kawaii themes
 - [x] Custom name, role, and tags

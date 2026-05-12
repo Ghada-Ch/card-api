@@ -36,8 +36,7 @@ export async function GET(req: NextRequest) {
     'Content-Type': 'image/svg+xml; charset=utf-8',
 
     // disable caching
-    'Cache-Control':
-      'no-store, no-cache, must-revalidate, proxy-revalidate',
+    'Cache-Control': 'public, s-maxage=86400, stale-while-revalidate=604800',
 
     Pragma: 'no-cache',
     Expires: '0',
