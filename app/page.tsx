@@ -190,7 +190,7 @@ export default function Home() {
   </p>
 
   <a
-    href="https://github.com/YOUR_USERNAME/YOUR_REPO"
+    href="https://github.com/Ghada-Ch/card-api"
     target="_blank"
     rel="noopener noreferrer"
     style={styles.starBtn}
